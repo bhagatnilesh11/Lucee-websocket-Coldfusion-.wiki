@@ -2,8 +2,8 @@ component {
 
     this.name = "websocket_chat";
     this.datasource = "clearcincomgis";
-   // this.s3.accessKeyId = "AKIAJMUITZFCWUWTMNWA";
-  //this.s3.awsSecretKey = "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";
+   // this.s3.accessKeyId = "";
+  //this.s3.awsSecretKey = "";
 
     function onApplicationStart(){
     	// applicationStop();abort;
